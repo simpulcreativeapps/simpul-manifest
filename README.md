@@ -61,6 +61,21 @@ Buat **dua** kunci (utama dan cadangan) dan masukkan keduanya ke `simpul-guard`.
      "notes_url": "https://github.com/simpulcreativeapps/simpul-sync/releases/tag/v0.2.0"
    }
    ```
+
+   Opsional untuk aplikasi Android (SimpulCut): **sorotan rilis**, yang tampil di notifikasi update,
+   banner update di aplikasi, dan Settings → App updates supaya orang tahu kenapa perlu update.
+   Isi di `release` dan/atau `beta_release`:
+   ```json
+   "highlights": ["Faster previews on phones with 4 GB RAM", "Remove background no longer crashes"],
+   "highlights_id": ["Pratinjau lebih cepat di HP RAM 4 GB", "Hapus latar tidak lagi crash"]
+   ```
+   - 2–5 baris, tiap baris maksimal 90 karakter, teks polos: tanpa tautan, tanpa `<`/`>`, tanpa
+     karakter kontrol. `highlights_id` (Indonesia) opsional, tapi kalau diisi jumlah barisnya harus
+     sama dengan `highlights` (Inggris). `validate` memeriksa semua ini.
+   - Tulis manfaatnya, bukan istilah internal: "Remove background no longer crashes", bukan
+     "fix SIGSEGV in ORT arena". Satu manfaat per baris, yang paling menarik di baris pertama
+     (hanya baris pertama yang terlihat sebelum diketuk).
+   - Aplikasi lama (0.1.9–0.2.1) mengabaikan kolom ini; tanda tangan tetap atas seluruh berkas.
 4. Tanda tangani, cek, lalu push:
    ```bash
    node tools/simpul-sign.mjs sign --key ~/.simpul-keys/simpul-manifest-<id>.key

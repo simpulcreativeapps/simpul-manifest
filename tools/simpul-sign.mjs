@@ -124,9 +124,37 @@ function validateManifest(m) {
       if (typeof r.sha256 !== 'string' || !/^[0-9a-f]{64}$/.test(r.sha256)) errs.push(`${p}.release.sha256 harus 64 karakter heksadesimal huruf kecil.`);
       if (r.notes_url != null && !isHttps(r.notes_url)) errs.push(`${p}.release.notes_url harus https.`);
       if (a.status === 'red') errs.push(`${p}.release harus null saat status red (tidak ada lagi update).`);
+      checkHighlights(r, `${p}.release`, errs);
     }
+    // beta_release (kanal beta aplikasi Android): hanya sorotan yang diperiksa di sini.
+    if (isObj(a.beta_release)) checkHighlights(a.beta_release, `${p}.beta_release`, errs);
   }
   return errs;
+}
+
+/* Sorotan rilis ("apa yang baru"): opsional, ditampilkan aplikasi di notifikasi dan banner update
+ * sebagai teks polos. 2-5 baris, tiap baris 1-90 karakter, tanpa karakter kontrol, tanpa tautan,
+ * tanpa markup. `highlights` = Inggris, `highlights_id` = Indonesia (jumlah baris harus sama). */
+const HIGHLIGHT_MIN = 2, HIGHLIGHT_MAX = 5, HIGHLIGHT_CHARS = 90;
+function checkHighlights(release, path, errs) {
+  for (const key of ['highlights', 'highlights_id']) {
+    const list = release[key];
+    if (list == null) continue;
+    const at = `${path}.${key}`;
+    if (!Array.isArray(list)) { errs.push(`${at} harus daftar teks.`); continue; }
+    if (list.length < HIGHLIGHT_MIN || list.length > HIGHLIGHT_MAX) errs.push(`${at} harus ${HIGHLIGHT_MIN}-${HIGHLIGHT_MAX} baris.`);
+    list.forEach((line, i) => {
+      if (typeof line !== 'string' || !line.trim()) { errs.push(`${at}[${i}] harus teks yang tidak kosong.`); return; }
+      if (line !== line.trim()) errs.push(`${at}[${i}] tidak boleh diawali/diakhiri spasi.`);
+      if ([...line].length > HIGHLIGHT_CHARS) errs.push(`${at}[${i}] lebih dari ${HIGHLIGHT_CHARS} karakter.`);
+      if (/[\p{Cc}\p{Cf}\u2028\u2029]/u.test(line)) errs.push(`${at}[${i}] mengandung karakter kontrol/format.`);
+      if (/https?:\/\/|www\.|[<>]/i.test(line)) errs.push(`${at}[${i}] tidak boleh berisi tautan atau markup.`);
+    });
+  }
+  if (release.highlights_id != null && release.highlights == null) errs.push(`${path}.highlights_id butuh highlights (Inggris).`);
+  if (Array.isArray(release.highlights) && Array.isArray(release.highlights_id) && release.highlights.length !== release.highlights_id.length) {
+    errs.push(`${path}.highlights dan highlights_id harus sama jumlah barisnya.`);
+  }
 }
 
 function loadManifest(file) {
