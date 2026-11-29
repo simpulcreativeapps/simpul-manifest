@@ -1,26 +1,54 @@
 {
   "schema": 1,
-  "issued_at": "2026-11-27T21:44:09Z",
+  "issued_at": "2026-11-29T03:21:22Z",
   "apps": {
     "cut": {
       "name": "SimpulCut Pro",
       "status": "green",
       "notice": null,
       "release": {
-        "version": "0.2.1-beta",
-        "version_code": 21000,
-        "url": "https://github.com/simpulcreativeapps/simpulcut-pro/releases/download/v0.2.1-beta/SimpulCut-Pro-0.2.1-beta-arm64-release.apk",
-        "sha256": "fbb713661ab64e97c8d50463b633d5248f6f1c046f0a5d718d4ae681cb5777c8",
-        "size": 136323206,
-        "notes_url": "https://github.com/simpulcreativeapps/simpulcut-pro/releases/tag/v0.2.1-beta"
+        "version": "0.3.0-beta",
+        "version_code": 30000,
+        "url": "https://github.com/simpulcreativeapps/simpulcut-pro/releases/download/v0.3.0-beta/SimpulCut-Pro-0.3.0-beta-arm64-release.apk",
+        "sha256": "fca8255a717859048c43c144c73ed324d9365ccef6ee996fe2d0c47bb5baaa5d",
+        "size": 176576809,
+        "notes_url": "https://github.com/simpulcreativeapps/simpulcut-pro/releases/tag/v0.3.0-beta",
+        "highlights": [
+          "AutoCut 2: smart cuts on faces, speech and the music's beat",
+          "Change background: describe one and your phone draws it",
+          "Select object and Magic Eraser for photos",
+          "Narrator voices in Indonesian and English, including Kiki",
+          "New photo editor, templates and AI search for every tool"
+        ],
+        "highlights_id": [
+          "AutoCut 2: potongan pintar dari wajah, suara, dan beat musik",
+          "Ganti latar: tulis keinginanmu, HP yang menggambarnya",
+          "Pilih objek dan Magic Eraser untuk foto",
+          "Suara narator Indonesia dan Inggris, termasuk Kiki",
+          "Editor foto baru, template, dan pencarian AI untuk semua alat"
+        ]
       },
       "beta_release": {
-        "version": "0.2.1-beta",
-        "version_code": 21000,
-        "url": "https://github.com/simpulcreativeapps/simpulcut-pro/releases/download/v0.2.1-beta/SimpulCut-Pro-0.2.1-beta-arm64-release.apk",
-        "sha256": "fbb713661ab64e97c8d50463b633d5248f6f1c046f0a5d718d4ae681cb5777c8",
-        "size": 136323206,
-        "notes_url": "https://github.com/simpulcreativeapps/simpulcut-pro/releases/tag/v0.2.1-beta"
+        "version": "0.3.0-beta",
+        "version_code": 30000,
+        "url": "https://github.com/simpulcreativeapps/simpulcut-pro/releases/download/v0.3.0-beta/SimpulCut-Pro-0.3.0-beta-arm64-release.apk",
+        "sha256": "fca8255a717859048c43c144c73ed324d9365ccef6ee996fe2d0c47bb5baaa5d",
+        "size": 176576809,
+        "notes_url": "https://github.com/simpulcreativeapps/simpulcut-pro/releases/tag/v0.3.0-beta",
+        "highlights": [
+          "AutoCut 2: smart cuts on faces, speech and the music's beat",
+          "Change background: describe one and your phone draws it",
+          "Select object and Magic Eraser for photos",
+          "Narrator voices in Indonesian and English, including Kiki",
+          "New photo editor, templates and AI search for every tool"
+        ],
+        "highlights_id": [
+          "AutoCut 2: potongan pintar dari wajah, suara, dan beat musik",
+          "Ganti latar: tulis keinginanmu, HP yang menggambarnya",
+          "Pilih objek dan Magic Eraser untuk foto",
+          "Suara narator Indonesia dan Inggris, termasuk Kiki",
+          "Editor foto baru, template, dan pencarian AI untuk semua alat"
+        ]
       }
     }
   }
