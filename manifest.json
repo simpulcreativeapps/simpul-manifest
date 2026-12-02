@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "issued_at": "2026-11-29T03:21:38Z",
+  "issued_at": "2026-12-02T08:04:45Z",
   "apps": {
     "launcher": {
       "name": "Simpul Launcher",
@@ -54,47 +54,47 @@
       "status": "green",
       "notice": null,
       "release": {
-        "version": "0.3.0-beta",
-        "version_code": 30000,
-        "url": "https://github.com/simpulcreativeapps/simpulcut-pro/releases/download/v0.3.0-beta/SimpulCut-Pro-0.3.0-beta-arm64-release.apk",
-        "sha256": "fca8255a717859048c43c144c73ed324d9365ccef6ee996fe2d0c47bb5baaa5d",
-        "size": 176576809,
-        "notes_url": "https://github.com/simpulcreativeapps/simpulcut-pro/releases/tag/v0.3.0-beta",
+        "version": "0.3.1-beta",
+        "version_code": 31000,
+        "url": "https://github.com/simpulcreativeapps/simpulcut-pro/releases/download/v0.3.1-beta/SimpulCut-Pro-0.3.1-beta-arm64-release.apk",
+        "sha256": "17fc8436ca2f5d1f3b95b4c083596a2d916188ee7295e968125d2acd9df0cae3",
+        "size": 176897256,
+        "notes_url": "https://github.com/simpulcreativeapps/simpulcut-pro/releases/tag/v0.3.1-beta",
         "highlights": [
-          "AutoCut 2: smart cuts on faces, speech and the music's beat",
-          "Change background: describe one and your phone draws it",
-          "Select object and Magic Eraser for photos",
-          "Narrator voices in Indonesian and English, including Kiki",
-          "New photo editor, templates and AI search for every tool"
+          "Template Creator: your photos and videos cut on a song's beat",
+          "AI Reff: start a song at the build-up, chorus 1 or chorus 2",
+          "Ready-made templates, including Sad, Joy and Love",
+          "Run in background, and fixes for a frozen preview and Play",
+          "Downloads and updates work when DNS can't find our servers"
         ],
         "highlights_id": [
-          "AutoCut 2: potongan pintar dari wajah, suara, dan beat musik",
-          "Ganti latar: tulis keinginanmu, HP yang menggambarnya",
-          "Pilih objek dan Magic Eraser untuk foto",
-          "Suara narator Indonesia dan Inggris, termasuk Kiki",
-          "Editor foto baru, template, dan pencarian AI untuk semua alat"
+          "Template Creator: foto dan videomu dipotong mengikuti beat lagu",
+          "AI Reff: mulai lagu dari build-up, reff 1, atau reff 2",
+          "Template siap pakai, termasuk Sad, Joy, dan Love",
+          "Jalan di latar belakang, dan perbaikan preview macet serta Play",
+          "Unduhan dan pembaruan jalan saat DNS tak menemukan server kami"
         ]
       },
       "beta_release": {
-        "version": "0.3.0-beta",
-        "version_code": 30000,
-        "url": "https://github.com/simpulcreativeapps/simpulcut-pro/releases/download/v0.3.0-beta/SimpulCut-Pro-0.3.0-beta-arm64-release.apk",
-        "sha256": "fca8255a717859048c43c144c73ed324d9365ccef6ee996fe2d0c47bb5baaa5d",
-        "size": 176576809,
-        "notes_url": "https://github.com/simpulcreativeapps/simpulcut-pro/releases/tag/v0.3.0-beta",
+        "version": "0.3.1-beta",
+        "version_code": 31000,
+        "url": "https://github.com/simpulcreativeapps/simpulcut-pro/releases/download/v0.3.1-beta/SimpulCut-Pro-0.3.1-beta-arm64-release.apk",
+        "sha256": "17fc8436ca2f5d1f3b95b4c083596a2d916188ee7295e968125d2acd9df0cae3",
+        "size": 176897256,
+        "notes_url": "https://github.com/simpulcreativeapps/simpulcut-pro/releases/tag/v0.3.1-beta",
         "highlights": [
-          "AutoCut 2: smart cuts on faces, speech and the music's beat",
-          "Change background: describe one and your phone draws it",
-          "Select object and Magic Eraser for photos",
-          "Narrator voices in Indonesian and English, including Kiki",
-          "New photo editor, templates and AI search for every tool"
+          "Template Creator: your photos and videos cut on a song's beat",
+          "AI Reff: start a song at the build-up, chorus 1 or chorus 2",
+          "Ready-made templates, including Sad, Joy and Love",
+          "Run in background, and fixes for a frozen preview and Play",
+          "Downloads and updates work when DNS can't find our servers"
         ],
         "highlights_id": [
-          "AutoCut 2: potongan pintar dari wajah, suara, dan beat musik",
-          "Ganti latar: tulis keinginanmu, HP yang menggambarnya",
-          "Pilih objek dan Magic Eraser untuk foto",
-          "Suara narator Indonesia dan Inggris, termasuk Kiki",
-          "Editor foto baru, template, dan pencarian AI untuk semua alat"
+          "Template Creator: foto dan videomu dipotong mengikuti beat lagu",
+          "AI Reff: mulai lagu dari build-up, reff 1, atau reff 2",
+          "Template siap pakai, termasuk Sad, Joy, dan Love",
+          "Jalan di latar belakang, dan perbaikan preview macet serta Play",
+          "Unduhan dan pembaruan jalan saat DNS tak menemukan server kami"
         ]
       }
     }
